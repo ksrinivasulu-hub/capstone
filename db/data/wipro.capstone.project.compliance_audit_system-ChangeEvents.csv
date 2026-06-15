@@ -1,0 +1,11 @@
+ID,audit_ID,fieldName,fieldLabel,oldValue,newValue,changeType,dataType,sequenceNo,isSensitive,comment
+c1001,a1b2c3d4-0001-4000-8000-000000000001,email,Email Address,old1@gmail.com,new1@gmail.com,MODIFIED,String,1,false,Email updated
+c1002,a1b2c3d4-0001-4000-8000-000000000001,phone,Phone Number,9999999999,8888888888,MODIFIED,Number,2,false,Phone updated
+
+c2001,a1b2c3d4-0002-4000-8000-000000000002,name,Full Name,Ram Kumar,Ravi Kumar,MODIFIED,String,1,false,Name correction
+
+c3001,a1b2c3d4-0003-4000-8000-000000000003,name,Full Name,null,Sita Sharma,ADDED,String,1,false,New customer created
+c3002,a1b2c3d4-0003-4000-8000-000000000003,email,Email Address,null,sita@gmail.com,ADDED,String,2,false,Initial email
+c3003,a1b2c3d4-0003-4000-8000-000000000003,phone,Phone Number,null,7777777777,ADDED,Number,3,false,Initial phone
+
+c4001,a1b2c3d4-0004-4000-8000-000000000004,email,Email Address,old4@gmail.com,new4@gmail.com,MODIFIED,String,1,true,Sensitive email change

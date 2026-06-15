@@ -1,0 +1,5 @@
+ID,name,email,phone,createdAt,createdBy,modifiedAt,modifiedBy
+1995575f-1102-4b2b-b275-aa678ba3a10c,Ravi Kumar,new1@gmail.com,8888888888,2023-01-01T00:00:00.000Z,srinu@example.com,2023-01-10T10:00:00.000Z,srinu@example.com
+2995575f-1102-4b2b-b275-aa678ba3a10c,Ravi Kumar 2,user2@gmail.com,9999998888,2023-02-01T00:00:00.000Z,ganesh@example.com,2023-02-12T11:30:00.000Z,ganesh@example.com
+3995575f-1102-4b2b-b275-aa678ba3a10c,Sita Sharma,sita@gmail.com,7777777777,2023-03-15T09:15:00.000Z,admin@example.com,2023-03-15T09:15:00.000Z,admin@example.com
+4995575f-1102-4b2b-b275-aa678ba3a10c,Arjun Reddy,new4@gmail.com,6666666666,2023-04-01T00:00:00.000Z,srinu@example.com,2023-04-18T14:45:00.000Z,srinu@example.com
