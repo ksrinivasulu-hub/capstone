@@ -20,6 +20,10 @@ service AuditService {
             action updateCustomer(name: String,
                                   email: String,
                                   phone: String) returns Customers;
+            action createCustomer(name: String,
+                                  email: String,
+                                  phone: String) returns Customers;
+
 
         };
 }
@@ -50,12 +54,15 @@ service ComplianceAnalyticsService {
     function getActionSummary() returns String;
 }
 
-annotate AuditService.Customers with @(
-    UI.LineItem: [
-        {
-            $Type: 'UI.DataFieldForAction',
-            Action: 'AuditService.updateCustomer',
-            Label: 'Update Customer'
-        }
-    ]
-);
+annotate AuditService.Customers with @(UI.LineItem: [
+    {
+    $Type : 'UI.DataFieldForAction',
+    Action: 'AuditService.updateCustomer',
+    Label : 'Update Customer'
+    },
+    {
+    $Type : 'UI.DataFieldForAction',
+    Action: 'AuditService.createCustomer',
+    Label : 'Create Customer'
+    }
+]);

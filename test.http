@@ -1,0 +1,30 @@
+#GET http://localhost:4004/odata/v4/audit/Customers
+
+### Update Customer Action
+POST http://localhost:4004/odata/v4/audit/Customers(1995575f-1102-4b2b-b275-aa678ba3a10c)/updateCustomer
+Content-Type: application/json
+
+{
+  "name": "Ravi Updated",
+  "email": "ravi.updated@gmail.com",
+  "phone": "9876543210"
+}
+
+### Get AuditLogs
+GET http://localhost:4004/odata/v4/audit/AuditLogs
+
+### Get ChangeEvents
+GET http://localhost:4004/odata/v4/audit/ChangeEvents
+
+### Delete Customer
+DELETE http://localhost:4004/odata/v4/audit/Customers(1995575f-1102-4b2b-b275-aa678ba3a10c)
+
+### Create a new Customer
+POST http://localhost:4004/odata/v4/audit/Customers
+Content-Type: application/json
+
+{
+  "name": "Sujitha",
+  "email": "sujitha@gmail.com",
+  "phone": "9573373915"
+}
